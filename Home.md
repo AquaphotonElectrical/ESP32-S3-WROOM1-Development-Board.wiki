@@ -21,6 +21,8 @@ JLCPCB offers a fantastic deal with a minimum order of just 5 PCBs for $2. Uploa
 
 Once satisfied with the design, proceed to place the order at an affordable rate. While 5 PCBs are available for $2, first-time orders qualify for an even more attractive offer: 10 PCBs for the same price. Click on "SAVE TO CART" to finalize the order.
 
+https://github.com/AquaphotonElectrical/ESP32-S3-WROOM1-Development-Board/wiki
+
 ![Add G](https://github.com/AquaphotonElectrical/ESP32-S3-WROOM1-Development-Board/assets/153740417/8c057558-4ab6-4fcf-9c75-88eab74d4afe)
 
 ![customize](https://github.com/AquaphotonElectrical/ESP32-S3-WROOM1-Development-Board/assets/153740417/91dadc96-9941-4840-8331-c757d33a5570)
